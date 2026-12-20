@@ -2,7 +2,7 @@ import axios from "axios";
 import {auth} from "../config";
 
 const api = axios.create({
-    baseURL: "http://localhost:3000/api"
+    baseURL: "https://blog-project-backend-green.vercel.app/api"
 });
 
 api.interceptors.request.use(async (config) => {

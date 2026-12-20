@@ -38,16 +38,6 @@ const handleAdd = ()=>{
                         <Column title="Title" dataIndex="title" key="title" />
                         <Column title="Date" dataIndex="date" key="date" />
                         <Column title="Description" dataIndex="description" key="description" />
-                        <Column
-                            title="Action"
-                            key="action"
-                            render={(_, record) => (
-                                <Space size="medium">
-                                    <a>Invite {record.lastName}</a>
-                                    <a>Delete</a>
-                                </Space>
-                            )}
-                        />
                     </Table>
                 </Card>
             </Flex>
