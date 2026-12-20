@@ -1,0 +1,102 @@
+#hero {
+    background-position: top center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+#hero::after {
+    position: absolute;
+    content: '';
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    opacity: .5;
+    z-index: -1;
+}
+
+#hero .hero {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 50px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+#hero h1 {
+    color: transparent;
+    display: block;
+    position: relative;
+    width: fit-content;
+    font-size: 4rem;
+    animation: text_animation .5s ease forwards;
+    animation-delay: 1s;
+    color: #fff;
+}
+
+#hero h1:nth-child(1) {
+    animation-delay: 1s;
+}
+
+#hero h1:nth-child(2) {
+    animation: text_animation_for_name .5s ease forwards;
+    animation-delay: 2s;
+}
+
+#hero h1 span {
+    width: 0;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #0958d9;
+    animation: text_box_animation 1s ease;
+    animation-delay: .5s;
+}
+
+#hero h1:nth-child(1) span {
+    animation-delay: .5s;
+}
+
+#hero h1:nth-child(2) span {
+    animation-delay: 1.5s;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #hero .hero {
+        padding: 0 25px;
+    }
+
+    #hero h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@keyframes text_box_animation{
+    50%{
+        width: 100%;
+        left: 0;
+    }
+    100%{
+        width: 0;
+        left: 100%;
+    }
+}
+@keyframes text_animation{
+    100%{
+        color: #fff;
+    }
+}
+@keyframes text_animation_for_name{
+    100%{
+        color: #0958d9;
+    }
+}
